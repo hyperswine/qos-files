@@ -17,3 +17,7 @@ qos run data/test.disk
 ```
 
 Keys: arrows move, ENTER opens a folder, SPACE previews a file, BACKSPACE goes up, R lists again.
+
+## Scripting
+
+Scripts around this project (build, test, release and other tooling) are written in [Sol](https://github.com/hyperswine/fprisc), the scripting language of the FP-RISC toolchain, and run with `sol script.sol`. Write new scripts in Sol only: no new Bash or Python scripts.
